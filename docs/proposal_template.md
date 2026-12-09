@@ -1,7 +1,7 @@
 # 📌 Project Proposal (Draft)
 
 ## 📝 Project Title  
-*Enter your initial project title here.*  
+*Attendance Checker Program*  
 
 ---
 
