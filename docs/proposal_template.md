@@ -5,7 +5,7 @@
 
 ---
 
-## 🔍 Problem Statement  
+## 🔍 Problem Statement  art
 What real-world problem does your project want to solve?  
 - Describe the issue or need you identified.  
 - Explain why this problem is relevant and worth solving.  
@@ -13,7 +13,7 @@ What real-world problem does your project want to solve?
 
 ---
 
-## 🎯 Project Objectives  
+## 🎯 Project Objectives  art
 Write at least **2–3 clear objectives** your project aims to achieve. Example:  
 - Objective 1: To analyze and summarize data from the chosen JSON dataset.  
 - Objective 2: To help users gain meaningful insights (e.g., averages, trends, patterns).  
@@ -21,7 +21,7 @@ Write at least **2–3 clear objectives** your project aims to achieve. Example:
 
 ---
 
-## ⚙️ Planned Features  
+## ⚙️ Planned Features  grace
 Your program must have **at least 5 features (minimum)**.  
 We have provided **2 starter ideas** for each dataset — you must design **at least 3 additional features**.  
 
@@ -35,7 +35,7 @@ We have provided **2 starter ideas** for each dataset — you must design **at l
 
 ---
 
-## ⌨️ Planned Inputs and Outputs  
+## ⌨️ Planned Inputs and Outputs  me
 
 - **Inputs**  
   - What kind of data will the user provide (if any)?  
@@ -47,7 +47,7 @@ We have provided **2 starter ideas** for each dataset — you must design **at l
 
 ---
 
-## 🧠 Logic Plan  
+## 🧠 Logic Plan  zab
 Describe your program’s logic:  
 
 ### Pseudocode  
@@ -59,12 +59,12 @@ If user chooses "2", list all borrowed books
 Repeat until user exits program
 
 
-### Flowchart  
+### Flowchart  grace
 Attach or draw a flowchart showing how the program will work.  
 
 ---
 
-## 📂 GitHub Repository Link  
+## 📂 GitHub Repository Link  all
 Paste your GitHub repository link here:  
 `https://github.com/username/project-proposal`  
 
