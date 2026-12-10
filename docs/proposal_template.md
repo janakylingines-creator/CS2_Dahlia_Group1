@@ -48,16 +48,48 @@ We have provided **2 starter ideas** for each dataset — you must design **at l
 ---
 
 ## 🧠 Logic Plan  zab
-Describe your program’s logic:  
 
 ### Pseudocode  
-Write your steps in plain English. Example:  
-Load JSON file
-Display menu of features
-If user chooses "1", compute average grade per student
-If user chooses "2", list all borrowed books
-Repeat until user exits program
+Describe your program’s logic:
 
+Pseudocode
+START
+Initialize the student attendance records.
+FOR each student in the student records:
+ a. Display the student's ID.
+ b. Display the student's name.
+ c. Set the following counters to zero:
+Present Count
+Absent Count
+Tardy Count
+Cut Class Count
+FOR each attendance record of the student:
+ a. Display the attendance date.
+ b. Check the attendance status.
+ c. IF the status is "Present":
+ Display "Present".
+ Add 1 to Present Count.
+ ELSE IF the status is "Absent - Excused":
+ Display "Absent - Excused".
+ Add 1 to Absent Count.
+ ELSE IF the status is "Absent - Unexcused":
+ Display "Absent - Unexcused".
+ Add 1 to Absent Count.
+ ELSE IF the status is "Tardy":
+ Display "Tardy".
+ Add 1 to Tardy Count.
+ ELSE IF the status is "Cut Class":
+ Display "Cut Class".
+ Add 1 to Cut Class Count.
+ d. END IF
+END FOR
+Display the student's attendance summary:
+Total Present
+Total Absent
+Total Tardy
+Total Cut Class
+END FOR
+END
 
 ### Flowchart  grace
 Attach or draw a flowchart showing how the program will work.  
