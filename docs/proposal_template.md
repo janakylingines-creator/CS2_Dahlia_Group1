@@ -1,4 +1,4 @@
-# 📌 Project Proposal (Draft)
+# 📌 Project Proposal 
 
 ## 📝 Project Title  
 *Attendance Checker Program*  
@@ -38,13 +38,17 @@ We have provided **2 starter ideas** for each dataset — you must design **at l
 ## ⌨️ Planned Inputs and Outputs  me
 
 - **Inputs**  
-  - What kind of data will the user provide (if any)?  
-  - Example: student ID, date range, product name  
+  - Menu option number (e.g., 1–5)     
+  - Student ID or student name (e.g., S001 or Alice Johnson)     
+  - Specific date or date range (e.g., 2025-09-01 to 2025-09-06)    
+  - Attendance status filter (e.g., Present, Tardy, Absent - Excused, Absent - Unexcused, Cut Class)
 
 - **Outputs**  
-  - What kind of results will your program display?  
-  - Example: class averages, top products, weather summary  
-
+  - Individual student attendance summary (total Present, Absent, Tardy, and Cut Class counts)   
+  - Individual student attendance rate / percentage   
+  - Class attendance averages per day   
+  - List of at-risk / truant students (flagged for Cut Class or Absent - Unexcused)   
+  - Filtered attendance records by student, date, or status
 ---
 
 ## 🧠 Logic Plan  zab
