@@ -85,12 +85,12 @@ FOR each attendance record of the student:
 END FOR 
 
 Display the student's attendance summary:
-Total Present
-Total Absent
-Total Tardy
-Total Cut Class
-END FOR
-END
+Total Present. 
+Total Absent.         
+Total Tardy.  
+Total Cut Class.  
+END FOR   
+END 
 
 ### Flowchart  grace
 Attach or draw a flowchart showing how the program will work.  
