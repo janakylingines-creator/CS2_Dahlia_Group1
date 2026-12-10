@@ -55,13 +55,21 @@ Describe your program’s logic:
 Pseudocode
 START
 Initialize the student attendance records.
+
 FOR each student in the student records:
+
  a. Display the student's ID.
+ 
  b. Display the student's name.
+ 
  c. Set the following counters to zero:
+ 
 Present Count
+
 Absent Count
+
 Tardy Count
+
 Cut Class Count
 FOR each attendance record of the student:
  a. Display the attendance date.
