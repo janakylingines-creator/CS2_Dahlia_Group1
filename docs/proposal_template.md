@@ -84,9 +84,9 @@ FOR each attendance record of the student:
  d. END IF   
 END FOR 
 
-Display the student's attendance summary:
-Total Present. 
-Total Absent.         
+Display the student's attendance summary:       
+Total Present.     
+Total Absent.             
 Total Tardy.  
 Total Cut Class.  
 END FOR   
