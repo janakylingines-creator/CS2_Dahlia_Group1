@@ -10,10 +10,8 @@ This repository serves as a STARTER TEMPLATE for the Yearlong Programming Projec
 - `README.md` → Basic introduction to our project.
 
 ## Introduction:
-1. Choose a dataset from the `/data` folder (e.g., students.json, sales.json, movies.json, etc.).
-2. Write your Project Proposal using the provided template (`/docs/proposal_template.md`).
-3. Update this `README.md` to describe your project idea.
-4. Commit and push your changes to GitHub.
+## 📖 Introduction
+The **Attendance Checker Program** is a Python-based data insights application built to help teachers and class officers record, track, and analyze daily student attendance. Using a persistent JSON dataset (`/data/students.json`), the program manages attendance records across five statuses—**Present**, **Tardy**, **Absent - Excused**, **Absent - Unexcused**, and **Cut Class**—and automatically generates individual attendance rates, daily class averages, and alerts for students with unexcused absences or cut classes.
 
 ## Steps
 - Forked and cloned this repository.
