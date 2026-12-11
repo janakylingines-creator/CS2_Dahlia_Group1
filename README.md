@@ -16,7 +16,8 @@ This repository serves as a STARTER TEMPLATE for the Yearlong Programming Projec
 4. Commit and push your changes to GitHub.
 
 ## Steps
-- Fork or clone this repository.
-- Open the datasets in the `/data` folder to explore the contents.
-- Follow the proposal template to draft your plan.
+- Forked and cloned this repository.
+- Opened the datasets in the `/data` folder to explore the contents.
+- Followed the proposal template to draft our plan.
+- Input the 
 
