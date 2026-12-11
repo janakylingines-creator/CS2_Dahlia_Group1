@@ -75,13 +75,13 @@ Add 1 to Cut Class Count.
 d. END IF     
 END FOR       
 
-Display the student's attendance summary:
-Total Present.
-Total Absent.
-Total Tardy.
-Total Cut Class.
-END FOR
-END
+Display the student's attendance summary:   
+Total Present.   
+Total Absent.   
+Total Tardy.   
+Total Cut Class.    
+END FOR      
+END   
 
-Flowchart
+**Flowchart**        
 CHECK DOCS -> https://docs.google.com/document/d/1YvNAbQxAVhg2lknsVHcPA4R0hM7O4LWNPBV7wWsFm3c/edit?tab=t.112i94jzz9s4
