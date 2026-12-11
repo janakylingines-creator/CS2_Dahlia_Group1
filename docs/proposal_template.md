@@ -14,9 +14,13 @@ The problem is finding a solution to helping people check and store attendance r
 
 ## 🎯 Project Objectives  art
 Write at least **2–3 clear objectives** your project aims to achieve. Example:  
-- Objective 1: To analyze and summarize data from the chosen JSON dataset.  
-- Objective 2: To help users gain meaningful insights (e.g., averages, trends, patterns).  
-- Objective 3: To practice JSON handling and Python programming concepts.  
+- Objective 1: To organize, store, and summarize daily student attendance records using a persistent JSON dataset so teachers and class advisers can avoid manual tracking and misplaced records.
+
+- Objective 2: To generate meaningful attendance insights—such as individual attendance histories, attendance percentages, and class trends—to help advisers, administrators, and parents monitor regular class participation.
+
+- Objective 3: To automatically identify and flag students with frequent unexcused absences or cut classes to support timely intervention for at-risk students.
+
+- Objective 4: To apply core Python programming concepts, including JSON file handling, loops, functions, and conditional logic, in building a practical data management tool. 
 
 ---
 
