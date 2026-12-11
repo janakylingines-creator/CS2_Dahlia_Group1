@@ -7,9 +7,8 @@
 
 ## 🔍 Problem Statement  art
 What real-world problem does your project want to solve?  
-- Describe the issue or need you identified.  
-- Explain why this problem is relevant and worth solving.  
-- Relate the problem to the dataset you selected (e.g., hospital, ecommerce, students, etc.).  
+
+The problem is finding a solution to helping people check and store attendance related information. This problem is relevant and worth solving because manually writing down the attendance of people can be time wasting, tiring, and some of the information may be lost. This  is related to student datasets because it is about storing and tracking student attendance. 
 
 ---
 
