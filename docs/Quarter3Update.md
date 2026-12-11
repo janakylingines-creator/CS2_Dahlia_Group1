@@ -1,5 +1,9 @@
 Members:
 
-Team Members and contribution (since the first quarter)
+Gines, Jana Kylin - Planned Inputs and Outputs, and GitHub Repository Setup (README.md)
 
-Update (what feature you did this third quarter)
+Tapec, Zabreenah Fae - Logic Plan and Pseudocode
+
+Pedro, Graceal Alvhee - Planned Features (Starter & Custom Features)
+
+Bumachi, Arthus Hunter - Project Title, Brief Description, Problem Statement, and Project Objectives
