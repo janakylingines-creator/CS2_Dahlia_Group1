@@ -57,8 +57,8 @@ c. Set the following counters to zero:
   1. Present Count.    
   2. Absent Count.   
   3. Tardy Count.   
-  4. Cut Class Count.
-FOR each attendance record of the student:
+  4. Cut Class Count.           
+FOR each attendance record of the student:              
 a. Display the attendance date.  
 b. Check the attendance status.  
 c. IF the status is "Present":  
