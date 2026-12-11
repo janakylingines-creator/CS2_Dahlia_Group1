@@ -48,31 +48,32 @@ Outputs
 🧠 **Logic Plan**
 Pseudocode
 Describe your program’s logic:
-
-Pseudocode START Initialize the student attendance records. FOR each student in the student records:
-a. Display the student's ID. 
-b. Display the student's name. 
-c. Set the following counters to zero: 
-  1. Present Count
-  2. Absent Count
-  3. Tardy Count
-  4. Cut Class Count
-FOR each attendance record of the student:
-a. Display the attendance date.
-b. Check the attendance status.
-c. IF the status is "Present":
-Display "Present".
-Add 1 to Present Count.
-ELSE IF the status is "Absent - Excused":
-Display "Absent - Excused". Add 1 to Absent Count. ELSE IF the status is "Absent - Unexcused":
-Display "Absent - Unexcused".
-Add 1 to Absent Count.
-ELSE IF the status is "Tardy":
-Display "Tardy".
-Add 1 to Tardy Count. ELSE IF the status is "Cut Class": Display "Cut Class".
-Add 1 to Cut Class Count.
-d. END IF
-END FOR
+ 
+Pseudocode START Initialize the student attendance records.   
+FOR each student in the student records:  
+a. Display the student's ID.   
+b. Display the student's name.   
+c. Set the following counters to zero:   
+  1. Present Count.    
+  2. Absent Count.   
+  3. Tardy Count.   
+  4. Cut Class Count.      
+FOR each attendance record of the student:  
+a. Display the attendance date.  
+b. Check the attendance status.  
+c. IF the status is "Present":  
+Display "Present".  
+Add 1 to Present Count.  
+ELSE IF the status is "Absent - Excused":  
+Display "Absent - Excused". Add 1 to Absent Count. ELSE IF the status is "Absent - Unexcused":  
+Display "Absent - Unexcused".  
+Add 1 to Absent Count.  
+ELSE IF the status is "Tardy":  
+Display "Tardy".  
+Add 1 to Tardy Count. ELSE IF the status is "Cut Class": Display "Cut Class".  
+Add 1 to Cut Class Count.   
+d. END IF     
+END FOR       
 
 Display the student's attendance summary:
 Total Present.
